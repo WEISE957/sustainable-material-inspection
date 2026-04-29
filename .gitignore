@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# YOLO / training artifacts (regenerable, large)
+runs/*/*/weights/last.pt
+*.pt.bak
+yolov8*.pt
+!runs/baseline/run_vanilla/weights/best.pt
+!runs/cbam/run_cbam/weights/best.pt
+
+# Datasets are heavy: track YAML only, not the images
+datasets/*/images/
+datasets/*/labels/
+
+# Submodule / vendored upstream that should be re-cloned by users
+# Comment out the next line if you want to ship YOLOv8-AM/ together
+# YOLOv8-AM/
+
+# Temp
+tmp/
+*.log

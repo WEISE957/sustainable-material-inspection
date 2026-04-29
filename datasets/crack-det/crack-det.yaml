@@ -1,0 +1,9 @@
+# Crack detection dataset (converted from Ultralytics crack-seg)
+# Polygon segmentation labels were converted to YOLO bbox format.
+path: /Users/liuzhixin/Desktop/BT-657/system/datasets/crack-det
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: crack

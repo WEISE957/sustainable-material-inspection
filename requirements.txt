@@ -1,0 +1,36 @@
+# Tested with Python 3.13.13 on macOS (Apple Silicon, MPS) — Apr 2026
+# Install: python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+# Deep learning core
+torch>=2.6,<3.0
+torchvision>=0.20
+
+# YOLO framework (PyPI ultralytics is used as fallback;
+# the modified version with attention modules lives in YOLOv8-AM/)
+ultralytics>=8.4.43
+
+# Data / vision
+opencv-python>=4.6
+pillow>=10
+numpy>=2.0
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.13
+
+# Utilities
+pyyaml>=6.0
+tqdm>=4.65
+psutil
+py-cpuinfo
+requests>=2.31
+
+# Image dataset crawling (optional, for supplementary data collection)
+icrawler>=0.6.10
+gdown>=5.0
+
+# Model export (optional)
+onnx>=1.15
+onnxruntime>=1.16
+timm>=1.0
+ultralytics-thop>=2.0
